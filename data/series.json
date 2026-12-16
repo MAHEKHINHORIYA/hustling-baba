@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "name": "HUSTLING BABA",
+    "handle": "@hustling.baba",
+    "instagramUrl": "https://www.instagram.com/hustling.baba/",
+    "eyebrow": "AN ANIMATED STORY SERIES • @HUSTLING.BABA",
+    "headline": "EVERY EMPIRE HAS A TURNING POINT",
+    "subheadline": "Every reel in exact order. No scrolling lost in the feed. Pick a series, follow the story, and watch each episode directly on Instagram."
+  },
+  "series": [
+    {
+      "id": "gautam-adani",
+      "category": "BIOGRAPHIES & FOUNDERS",
+      "title": "GAUTAM ADANI",
+      "subtitle": "THE UNSEEN ORIGIN",
+      "tagline": "From sorting diamonds at 16 in Mumbai to the 6 a.m. milkman ambush and beyond.",
+      "coverImage": "assets/gautam-adani-real.jpg",
+      "coverAlt": "Gautam Adani portrait",
+      "statusLabel": "2 EPISODES LIVE • EP 03 NEXT",
+      "badge": "SERIES 01",
+      "episodes": [
+        {
+          "ep": "01",
+          "code": "EPISODE 01",
+          "title": "16 & SORTING DIAMONDS IN MUMBAI",
+          "subtitle": "MAHENDRA BROTHERS TO OWN BROKERAGE",
+          "summary": "At 16, Gautam leaves Ahmedabad for Bombay, passes out on local trains juggling college and diamond sorting, quits school for Dhanji Street, and gambles ₹1.5 lakh on spoken trust.",
+          "duration": "0:30",
+          "thumbnail": "assets/adani-ep01.jpg",
+          "status": "live",
+          "reelUrl": "https://www.instagram.com/hustling.baba/"
+        },
+        {
+          "ep": "02",
+          "code": "EPISODE 02",
+          "title": "THE 6 A.M. MILKMAN TRAP",
+          "subtitle": "THE ₹1.5 LAKH RECOVERY",
+          "summary": "A buyer vanishes with ₹1.5 lakh of diamonds. Zero contracts, zero phone replies. Teen Gautam and cousin Girish slip inside behind the 6 a.m. milkman to square the deal.",
+          "duration": "0:40",
+          "thumbnail": "assets/adani-ep02.jpg",
+          "status": "live",
+          "reelUrl": "https://www.instagram.com/hustling.baba/"
+        },
+        {
+          "ep": "03",
+          "code": "EPISODE 03",
+          "title": "ONE SCOOTER & 70,000 TONNES",
+          "subtitle": "AHMEDABAD PLASTICS & LICENCE RAJ",
+          "summary": "A sudden phone call pulls Gautam from Mumbai diamonds back to Gujarat to rescue a struggling polymer unit and break a 200 MT import bottleneck.",
+          "duration": "COMING SOON",
+          "thumbnail": "assets/adani-ep03-preview.jpg",
+          "status": "upcoming",
+          "reelUrl": ""
+        },
+        {
+          "ep": "04",
+          "code": "EPISODE 04",
+          "title": "THE UNBUILT PORT AT MUNDRA",
+          "subtitle": "BARREN KUTCH TO INDIA'S LARGEST PORT",
+          "summary": "When a major joint venture collapses, Gautam bets everything on barren coastal flats in Kutch to build a private port from scratch.",
+          "duration": "UPCOMING",
+          "thumbnail": "assets/adani-ep01-train.jpg",
+          "status": "upcoming",
+          "reelUrl": ""
+        }
+      ]
+    }
+  ],
+  "upcomingSeries": [
+    {
+      "index": "01",
+      "category": "ANCIENT WISDOM",
+      "title": "CHANAKYA",
+      "hook": "Strategy, statecraft, and the vow of the open tuft.",
+      "status": "STAY TUNED"
+    },
+    {
+      "index": "02",
+      "category": "INDIAN EPICS",
+      "title": "MAHABHARAT",
+      "hook": "The untold human turning points inside the greatest epic.",
+      "status": "STAY TUNED"
+    },
+    {
+      "index": "03",
+      "category": "BOOKS & MINDSET",
+      "title": "PSYCHOLOGY & IDEAS",
+      "hook": "Visual stories distilled from life-changing books.",
+      "status": "STAY TUNED"
+    },
+    {
+      "index": "04",
+      "category": "AI SERIES 2026",
+      "title": "FUTURE & TECHNOLOGY",
+      "hook": "Sharp, story-first breakdowns of the shifts reshaping our world.",
+      "status": "STAY TUNED"
+    }
+  ]
+}

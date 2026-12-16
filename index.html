@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hustling Baba (@hustling.baba) — Animated Story Series</title>
+  <meta name="description" content="Watch every @hustling.baba animated story series in order. Start with the Gautam Adani origin series and explore upcoming episodes on Instagram." />
+  <meta property="og:title" content="Hustling Baba — Story Series Archive" />
+  <meta property="og:description" content="Every Instagram reel series organized episode by episode. Watch the Gautam Adani series in order." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B0B0D" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark" aria-label="Hustling Baba Home">
+        <span class="brand-title">HUSTLING BABA</span>
+        <span class="brand-handle">@hustling.baba</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#series">Series</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#upcoming">Stay Tuned</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a
+        id="header-ig-btn"
+        href="https://www.instagram.com/hustling.baba/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-sm"
+      >
+        Follow on IG
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-eyebrow">AN ANIMATED STORY SERIES • @HUSTLING.BABA</p>
+          <h1 class="hero-headline" id="hero-headline">
+            EVERY EMPIRE HAS<br />A TURNING POINT
+          </h1>
+          <p class="hero-subheadline" id="hero-subheadline">
+            Every reel in exact order. No scrolling lost in the feed. Pick a series, follow the story, and watch each episode directly on Instagram.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-open-series-btn">
+              Watch Gautam Adani
+            </button>
+            <a href="#upcoming" class="btn btn-outline">
+              What's Coming Next
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <button
+            type="button"
+            class="hero-portrait-card"
+            id="hero-portrait-trigger"
+            aria-label="Open Gautam Adani Series Episodes"
+          >
+            <img
+              src="assets/gautam-adani-real.jpg"
+              alt="Gautam Adani portrait — Series 01"
+              class="hero-portrait-img"
+            />
+            <div class="hero-portrait-scrim"></div>
+            <div class="hero-portrait-caption">
+              <span class="portrait-meta">SERIES 01 — GAUTAM ADANI (2 EPISODES)</span>
+              <svg class="orange-stroke" viewBox="0 0 260 16" fill="none" aria-hidden="true">
+                <path d="M4 11C72 4 176 3 256 9" stroke="#F15A24" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <span class="portrait-tap-pill">Tap to open episodes →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Guide Band (Matching Reference "THE STORY IN THREE ACTS") -->
+    <section class="guide-band" id="about">
+      <div class="container">
+        <h2 class="section-heading">HOW THIS ARCHIVE WORKS</h2>
+        <div class="guide-grid">
+          <div class="guide-media">
+            <img
+              src="assets/adani-ep01-train.jpg"
+              alt="Animated scene from Gautam Adani Episode 01"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="guide-steps">
+            <article class="guide-step">
+              <span class="step-code">01 PICK A SERIES</span>
+              <p>Choose any story collection below by its cover — starting with Gautam Adani.</p>
+            </article>
+            <article class="guide-step">
+              <span class="step-code">02 FOLLOW IN ORDER</span>
+              <p>Every part is numbered chronologically so you never miss Episode 01 before Episode 02.</p>
+            </article>
+            <article class="guide-step">
+              <span class="step-code">03 WATCH ON IG</span>
+              <p>Tap any episode to jump straight to that exact Reel on Instagram.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Series Section (Profile-Style Thumbnail Card -> Click to View Episodes) -->
+    <section class="series-section" id="series">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading">FEATURED SERIES</h2>
+          <span class="section-tag">CLICK A SERIES TO VIEW EPISODES</span>
+        </div>
+
+        <div class="series-grid" id="series-grid">
+          <!-- Populated dynamically from data/series.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Watch Episodes Row (Matching Reference "CONTINUE WATCHING") -->
+    <section class="episodes-section" id="episodes">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading">WATCH BY EPISODE</h2>
+          <span class="section-tag">OPENS DIRECTLY ON INSTAGRAM</span>
+        </div>
+
+        <div class="episodes-grid" id="quick-episodes-grid">
+          <!-- Populated dynamically from data/series.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming / Stay Tuned Section -->
+    <section class="upcoming-section" id="upcoming">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-heading">COMING SOON • STAY TUNED</h2>
+          <span class="section-tag">NEXT SERIES IN PRODUCTION</span>
+        </div>
+
+        <div class="upcoming-grid" id="upcoming-grid">
+          <!-- Populated dynamically from data/series.json -->
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <p class="cta-kicker">NEW EPISODES DROP WEEKLY</p>
+            <h3 class="cta-title">DON'T MISS EPISODE 03 &amp; UPCOMING SERIES</h3>
+          </div>
+          <a
+            href="https://www.instagram.com/hustling.baba/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Follow @hustling.baba on Instagram ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-title">HUSTLING BABA</span>
+        <span class="footer-divider" aria-hidden="true">|</span>
+        <span class="footer-tagline">AN INSTAGRAM STORY ARCHIVE</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#series">Series</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#upcoming">Stay Tuned</a>
+        <a href="#about">About</a>
+      </div>
+
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/hustling.baba/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Hustling Baba on Instagram"
+          class="ig-icon-link"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>@hustling.baba</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Series Episodes Modal / Drawer -->
+  <div class="drawer-backdrop" id="series-drawer" hidden aria-hidden="true">
+    <div
+      class="drawer-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-series-title"
+    >
+      <div class="drawer-topbar">
+        <span class="drawer-kicker" id="drawer-series-category">SERIES ARCHIVE</span>
+        <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="Close episodes">
+          ✕ Close
+        </button>
+      </div>
+
+      <div class="drawer-hero">
+        <img id="drawer-cover-img" src="" alt="" class="drawer-cover" />
+        <div class="drawer-hero-info">
+          <span class="drawer-badge" id="drawer-series-badge">SERIES 01</span>
+          <h2 class="drawer-title" id="drawer-series-title">GAUTAM ADANI</h2>
+          <p class="drawer-subtitle" id="drawer-series-subtitle">THE UNSEEN ORIGIN</p>
+          <p class="drawer-tagline" id="drawer-series-tagline"></p>
+        </div>
+      </div>
+
+      <div class="drawer-episodes-wrap">
+        <div class="drawer-episodes-head">
+          <h3>EPISODES IN CHRONOLOGICAL ORDER</h3>
+          <span>TAP ANY LIVE EPISODE TO WATCH ON INSTAGRAM ↗</span>
+        </div>
+        <div class="drawer-episodes-list" id="drawer-episodes-list">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
