@@ -18,7 +18,8 @@
     drawerTagline: document.getElementById('drawer-series-tagline'),
     drawerEpisodesList: document.getElementById('drawer-episodes-list'),
     heroOpenSeriesBtn: document.getElementById('hero-open-series-btn'),
-    heroPortraitTrigger: document.getElementById('hero-portrait-trigger')
+    heroPortraitTrigger: document.getElementById('hero-portrait-trigger'),
+    heroPortraitMeta: document.getElementById('hero-portrait-meta')
   };
 
   function escapeHtml(str) {
@@ -200,8 +201,13 @@
       renderQuickEpisodes(data.series);
       renderUpcoming(data.upcomingSeries);
 
-      const firstId = data.series[0]?.id;
+      const primarySeries = data.series[0];
+      const firstId = primarySeries?.id;
       if (firstId) {
+        const liveCount = primarySeries.episodes.filter((e) => e.status === 'live').length;
+        if (els.heroPortraitMeta) {
+          els.heroPortraitMeta.textContent = `${primarySeries.badge} — ${primarySeries.title} (${liveCount} EPISODES)`;
+        }
         els.heroOpenSeriesBtn.addEventListener('click', () => openSeriesDrawer(firstId));
         els.heroPortraitTrigger.addEventListener('click', () => openSeriesDrawer(firstId));
       }

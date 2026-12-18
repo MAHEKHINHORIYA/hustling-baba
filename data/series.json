@@ -16,7 +16,7 @@
       "tagline": "From sorting diamonds at 16 in Mumbai to the 6 a.m. milkman ambush and beyond.",
       "coverImage": "assets/gautam-adani-real.jpg",
       "coverAlt": "Gautam Adani portrait",
-      "statusLabel": "2 EPISODES LIVE • EP 03 NEXT",
+      "statusLabel": "3 EPISODES LIVE • EP 04 NEXT",
       "badge": "SERIES 01",
       "episodes": [
         {
@@ -44,22 +44,22 @@
         {
           "ep": "03",
           "code": "EPISODE 03",
-          "title": "ONE SCOOTER & 70,000 TONNES",
-          "subtitle": "AHMEDABAD PLASTICS & LICENCE RAJ",
-          "summary": "A sudden phone call pulls Gautam from Mumbai diamonds back to Gujarat to rescue a struggling polymer unit and break a 200 MT import bottleneck.",
-          "duration": "COMING SOON",
-          "thumbnail": "assets/adani-ep03-preview.jpg",
-          "status": "upcoming",
-          "reelUrl": ""
+          "title": "THE FIRST-CLASS TRAIN FLOOR",
+          "subtitle": "GUJARAT PLASTICS & JAY-JATIN",
+          "summary": "Pulled from Mumbai diamonds to a bleeding Gujarat plastics unit, Gautam traces one missed sack trademark to Mumbai importers Jay and Jatin and sleeps on their first-class train floor to learn the trade.",
+          "duration": "0:45",
+          "thumbnail": "assets/adani-ep03.jpg",
+          "status": "live",
+          "reelUrl": "https://www.instagram.com/reel/DhFI2aMNf9_/?avpt=MWllYTBhc2djbnp5Ng=="
         },
         {
           "ep": "04",
           "code": "EPISODE 04",
-          "title": "THE UNBUILT PORT AT MUNDRA",
-          "subtitle": "BARREN KUTCH TO INDIA'S LARGEST PORT",
-          "summary": "When a major joint venture collapses, Gautam bets everything on barren coastal flats in Kutch to build a private port from scratch.",
-          "duration": "UPCOMING",
-          "thumbnail": "assets/adani-ep01-train.jpg",
+          "title": "THE 10-MINUTE LC & SOUTH KOREA",
+          "subtitle": "200 TONNES WITH ZERO BANK LOAN",
+          "summary": "At age 20, Gautam flies to South Korea, kisses the tarmac, orders 10x his factory's capacity, gets stamped REJECTED by the bank, and clears the Letter of Credit in 10 minutes.",
+          "duration": "COMING SOON",
+          "thumbnail": "assets/adani-ep04-preview.jpg",
           "status": "upcoming",
           "reelUrl": ""
         }
